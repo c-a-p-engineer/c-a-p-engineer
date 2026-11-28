@@ -44,6 +44,7 @@
 
 - **[これ、AIでできるんだ！](https://techbookfest.org/product/bMy46d1aRqV5LEGpk6ydVs)** — AIを初めて使う人向けの暮らしと仕事の便利ワザ。110ページ。**2026-11-19現在、商品審査待ち**。
 - [AIハーネスもAIに丸投げ！](https://techbookfest.org/product/1NTjuKRyttbCdaRrhntLXW) — AIの記憶・Skill・指示・運用を改善する実践。
+  - [RAW版](https://techbookfest.org/product/34yP4MiyNS2XAmvv52MRi0?productVariantID=jbuArQViZm7wPbZUZ4GEDu) — 通常版とは別の商品ページ。
 - [えいちを求めて、叡智に至る。](https://techbookfest.org/product/4MG7EcRAi226dSWg2yX4P4) — 画像生成AIの表現と境界を探る実験録。
 - [私は、ただ答えるだけのAIでいたくない](https://techbookfest.org/product/rNcxAWCrbXQU6q98nLWD8T) — AIとの協働と判断をテーマにしたエッセイ。
 
