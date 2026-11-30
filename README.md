@@ -28,6 +28,15 @@
 
 <br />
 
+## SUPPORT / 活動支援
+
+技術記事の執筆、書籍制作、個人開発、OSSなどの活動を応援していただけると励みになります。
+
+[活動支援ページを見る →](https://c-a-p-engineer.github.io/support/)  
+Amazonほしい物リスト・同人書籍・商業書籍をまとめています。
+
+<br />
+
 ## BOOK / 商業出版
 
 **[実践AI駆動開発 ― 壊れにくいコードを生むための設計者思考](https://nextpublishing.jp/book/19913.html)**  
